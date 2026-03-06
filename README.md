@@ -30,7 +30,7 @@ Users can browse different types of rooms, check availability dates, and navigat
 
 ---
 
-**## 🧰 Tech Stack**
+**🧰 Tech Stack**
 
 * **React.js**
 * **JavaScript (ES6)**
@@ -39,7 +39,7 @@ Users can browse different types of rooms, check availability dates, and navigat
 
 ---
 
-**## 📂 Folder Structure**
+**📂 Folder Structure**
 ```
 Hotel-Management/
 │
